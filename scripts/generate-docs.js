@@ -36,6 +36,7 @@ const endpoints = [
         notes: [
             "`skin_id` points to the skin in `skins.json`.",
             "`market_hash_name` is the exact name used on the Steam Community Market.",
+            "The Genuine P250 | X-Ray can't be sold, so its `market_hash_name` is `null`.",
         ],
     },
     {
@@ -138,6 +139,16 @@ const endpoints = [
         description: "Name tags, the StatTrak swap tool, storage units and other tools.",
     },
     {
+        id: "trivia",
+        file: "trivia.json",
+        title: "Trivia",
+        description: "Stories behind some items, like why the M4A4 Howl is Contraband.",
+        notes: [
+            "Each entry is one story with all the items it's about. Use their `id` to find the full item in its own list.",
+            "Stories without a translation are in English.",
+        ],
+    },
+    {
         id: "all",
         file: "all.json",
         title: "All items",
@@ -155,6 +166,7 @@ const endpoints = [
         notes: [
             "`skins` is keyed by `weapon_id`, then `paint_index`.",
             "`pets` is keyed by `<pet_id>_<style>`, or `<pet_id>` for pets without styles.",
+            "`base_weapons` only has stock guns and the Zeus x27, for weapons without a `paint_index`.",
             "Every other category is keyed by `def_index`.",
         ],
     },
@@ -208,11 +220,15 @@ const FIELD_DESCRIPTIONS = {
     icon_base: "Keychain family",
     phase: "Doppler phase",
     special_notes: "Trivia about the item, each with a source link",
+    text: "The story",
+    source: "Link to where the story comes from",
+    items: "Items the story is about",
     player: "Player information",
     premier_season: "Premier season number",
     loot_list: "Loot list information",
     paint_index: "Paint kit index",
     legacy_model: "Uses the legacy (CS:GO) weapon model",
+    levels: "Image of each upgrade level",
 };
 
 // ---------- helpers ----------

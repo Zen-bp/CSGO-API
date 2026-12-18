@@ -40,25 +40,26 @@ Schemas and real examples for each file are in the [docs](https://bymykel.github
 <!-- ENDPOINTS:START -->
 | File | What's inside | Items | Size |
 | --- | --- | ---: | ---: |
-| [`skins.json`](https://bymykel.github.io/CSGO-API/skins.html) | Every weapon, knife and glove skin | 2,246 | 4.9 MB |
-| [`skins_not_grouped.json`](https://bymykel.github.io/CSGO-API/skins-not-grouped.html) | The same skins, with one entry per wear and per StatTrak or Souvenir version | 22,607 | 34.3 MB |
-| [`stickers.json`](https://bymykel.github.io/CSGO-API/stickers.html) | Every sticker: tournament, team, player autographs and the rest | 11,907 | 18.7 MB |
-| [`sticker_slabs.json`](https://bymykel.github.io/CSGO-API/sticker-slabs.html) | Stickers sealed in a slab that hangs on a weapon like a charm | 11,907 | 17.1 MB |
+| [`skins.json`](https://bymykel.github.io/CSGO-API/skins.html) | Every weapon, knife and glove skin | 2,246 | 5.0 MB |
+| [`skins_not_grouped.json`](https://bymykel.github.io/CSGO-API/skins-not-grouped.html) | The same skins, with one entry per wear and per StatTrak or Souvenir version | 22,608 | 34.7 MB |
+| [`stickers.json`](https://bymykel.github.io/CSGO-API/stickers.html) | Every sticker: tournament, team, player autographs and the rest | 11,927 | 18.8 MB |
+| [`sticker_slabs.json`](https://bymykel.github.io/CSGO-API/sticker-slabs.html) | Stickers sealed in a slab that hangs on a weapon like a charm | 11,927 | 17.2 MB |
 | [`keychains.json`](https://bymykel.github.io/CSGO-API/keychains.html) | Charms you can hang on weapons | 78 | 78 KB |
 | [`collections.json`](https://bymykel.github.io/CSGO-API/collections.html) | Skin collections and the items in each one | 110 | 1.2 MB |
-| [`crates.json`](https://bymykel.github.io/CSGO-API/crates.html) | Cases, souvenir packages, capsules (sticker, autograph, patch, pin), graffiti boxes and music kit boxes | 485 | 7.8 MB |
+| [`crates.json`](https://bymykel.github.io/CSGO-API/crates.html) | Cases, souvenir packages, capsules (sticker, autograph, patch, pin), graffiti boxes and music kit boxes | 486 | 7.8 MB |
 | [`keys.json`](https://bymykel.github.io/CSGO-API/keys.html) | Case keys and which cases they open | 39 | 33 KB |
-| [`collectibles.json`](https://bymykel.github.io/CSGO-API/collectibles.html) | Coins, pins, service medals, trophies, operation passes and souvenir tokens | 677 | 480 KB |
+| [`collectibles.json`](https://bymykel.github.io/CSGO-API/collectibles.html) | Coins, pins, service medals, trophies, operation passes and souvenir tokens | 683 | 488 KB |
 | [`agents.json`](https://bymykel.github.io/CSGO-API/agents.html) | Agents (player models) for both sides | 63 | 86 KB |
 | [`patches.json`](https://bymykel.github.io/CSGO-API/patches.html) | Patches you can put on agents | 112 | 78 KB |
 | [`graffiti.json`](https://bymykel.github.io/CSGO-API/graffiti.html) | Sealed graffiti | 2,144 | 1.9 MB |
 | [`music_kits.json`](https://bymykel.github.io/CSGO-API/music-kits.html) | Music kits, StatTrak versions included | 207 | 247 KB |
-| [`base_weapons.json`](https://bymykel.github.io/CSGO-API/base-weapons.html) | Weapons, knives and gloves with no skin on them | 75 | 37 KB |
+| [`base_weapons.json`](https://bymykel.github.io/CSGO-API/base-weapons.html) | Weapons, knives and gloves with no skin on them | 75 | 42 KB |
 | [`highlights.json`](https://bymykel.github.io/CSGO-API/highlights.html) | Souvenir highlight charms | 926 | 1.0 MB |
 | [`pets.json`](https://bymykel.github.io/CSGO-API/pets.html) | Pet chickens, one entry per pet and style | 36 | 20 KB |
-| [`tools.json`](https://bymykel.github.io/CSGO-API/tools.html) | Name tags, the StatTrak swap tool, storage units and other tools | 5 | 2 KB |
-| [`all.json`](https://bymykel.github.io/CSGO-API/all.html) | Every item from every list in a single object, keyed by `id` | 50,377 | 83.0 MB |
-| [`inventory.json`](https://bymykel.github.io/CSGO-API/inventory.html) | A slim lookup table for matching items from a Steam inventory | 28,649 | 11.4 MB |
+| [`tools.json`](https://bymykel.github.io/CSGO-API/tools.html) | Name tags, the StatTrak swap tool, storage units and other tools | 8 | 4 KB |
+| [`trivia.json`](https://bymykel.github.io/CSGO-API/trivia.html) | Stories behind some items, like why the M4A4 Howl is Contraband | 14 | 15 KB |
+| [`all.json`](https://bymykel.github.io/CSGO-API/all.html) | Every item from every list in a single object, keyed by `id` | 51,354 | 84.7 MB |
+| [`inventory.json`](https://bymykel.github.io/CSGO-API/inventory.html) | A slim lookup table for matching items from a Steam inventory | 28,734 | 11.6 MB |
 <!-- ENDPOINTS:END -->
 
 <details>
